@@ -43,7 +43,9 @@ A beginner-friendly session covering Transformer architecture, Large Language Mo
 
 **Platform:** Google Colab
 
-**Pre-trained Model:** `google/flan-t5-small`
+**Pre-trained Model:** `Qwen/Qwen2.5-0.5B-Instruct`
+
+**Model Type:** Instruction-tuned Causal Language Model
 
 **Framework:** Hugging Face Transformers
 
@@ -51,9 +53,9 @@ A beginner-friendly session covering Transformer architecture, Large Language Mo
 
 ### Practical Steps
 
-1. Install required libraries.
+1. Install the required libraries.
 2. Import Python libraries.
-3. Load the pre-trained FLAN-T5 Small model using the Hugging Face Pipeline.
+3. Load the pre-trained Qwen2.5-0.5B-Instruct model using the Hugging Face Pipeline.
 4. Perform text generation.
 5. Implement zero-shot prompting.
 6. Implement one-shot prompting.
@@ -77,19 +79,16 @@ Tokenization
 Token IDs
     |
     v
-Embeddings + Positional Information
+Token Embeddings + Positional Information
     |
     v
-Transformer Architecture
+Transformer Decoder
     |
     v
-Attention Mechanism
+Self-Attention and Feed-Forward Layers
     |
     v
-Contextual Representation
-    |
-    v
-Output Token Prediction
+Next Token Prediction
     |
     v
 Generated Text
@@ -118,11 +117,12 @@ Response Evaluation
 
 ## Learning Outcome
 
-By completing Day 19, we understand the fundamentals of Transformers and LLMs, explore how language models generate text, and implement different prompt engineering techniques using a pre-trained model.
+By completing Day 19, we understand the fundamentals of Transformers and LLMs, explore how instruction-tuned language models generate text, and implement different prompt engineering techniques using a pre-trained Qwen model.
 
 ---
 
 **Channel:** Bharat Builds  
 **Series:** 21 Days to ML Engineer  
 **Day:** 19 of 21  
-**Platform:** Google Colab
+**Platform:** Google Colab  
+**Model:** Qwen2.5-0.5B-Instruct
